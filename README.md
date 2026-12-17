@@ -372,18 +372,16 @@ git push origin feature-name
 
 ---
 
-# 📜 License
 
-This project is released under the **MIT License**.
 
 ---
 
 # 👨‍💻 Author
 
-**Pushpak Agarwal**
+**Palak Jambhale**
 
 GitHub
-https://github.com/PushpakAg10
+https://github.com/Palaksinbox
 
 ---
 
