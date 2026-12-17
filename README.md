@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-OpenCV-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
 An **AI-assisted generative art tool** that allows users to create **traditional Kolam patterns and kaleidoscope-style designs** using drawing tools, symmetry algorithms, and voice commands through a virtual assistant named **Chitra**.
